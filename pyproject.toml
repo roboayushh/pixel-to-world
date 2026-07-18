@@ -1,0 +1,27 @@
+[project]
+name = "pixel-to-world"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.11.1",
+    "numpy>=2.4.6",
+    "open3d>=0.19.0",
+    "opencv-python>=5.0.0.93",
+    "pillow>=12.3.0",
+    "pyyaml>=6.0.3",
+    "rich>=15.0.0",
+    "scikit-image>=0.26.0",
+    "torch>=2.13.0",
+    "torchvision>=0.28.0",
+    "typer>=0.27.0",
+]
+
+[dependency-groups]
+dev = [
+    "pre-commit>=4.6.0",
+    "pytest>=9.1.1",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.15.22",
+]
